@@ -12,3 +12,6 @@ OpenGL 参考サイト　　https://learnopengl.com/
 
 
 particle   https://10.gigafile.nu/1126-b0af91085ccc15e55d9281e9a2766b9c1
+
+メモ
+SDL_CreateRGBSurfaceWithFormatFrom 
