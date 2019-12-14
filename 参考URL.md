@@ -15,3 +15,6 @@ particle   https://10.gigafile.nu/1126-b0af91085ccc15e55d9281e9a2766b9c1
 
 メモ
 SDL_CreateRGBSurfaceWithFormatFrom 
+
+ライブラリを含むファイル
+https://29.gigafile.nu/0212-d99ea5f96025d4b8a6a24c037cb643f16
