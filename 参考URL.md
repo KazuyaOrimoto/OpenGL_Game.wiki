@@ -25,3 +25,6 @@ https://26.gigafile.nu/0219-bf99381d70066d6883414788de2f69446
 
 モデルファイル　　
 https://38.gigafile.nu/1228-bc94c837e3a0c7dc5ae803079470fc11c
+
+Effekseerファイル
+https://9.gigafile.nu/0318-jb69e9788a5ce6cb205a54940b130be11
