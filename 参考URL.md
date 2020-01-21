@@ -20,7 +20,7 @@ SDL_CreateRGBSurfaceWithFormatFrom
 https://29.gigafile.nu/0212-d99ea5f96025d4b8a6a24c037cb643f16
 
 ライブラリ
-https://23.gigafile.nu/0319-c4c77e037dd06461eea3e1600b95cca73
+https://13.gigafile.nu/0321-d945ab392556772a9aeb16d870ad38a9a
 
 DLLファイル
 https://26.gigafile.nu/0219-bf99381d70066d6883414788de2f69446
